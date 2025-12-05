@@ -1,0 +1,188 @@
+import { Restaurant } from '../types';
+
+export const CITIES = [
+  'Praha',
+  'Brno',
+  'Ostrava',
+  'Plzeň',
+  'Liberec',
+  'Olomouc',
+  'České Budějovice',
+  'Hradec Králové',
+  'Ústí nad Labem',
+  'Pardubice',
+];
+
+export const CUISINES = [
+  'Česká',
+  'Italská',
+  'Asijská',
+  'Indická',
+  'Mexická',
+  'Burger',
+  'Vegetariánská',
+  'Mezinárodní',
+];
+
+export const FEATURES = [
+  'Terasa',
+  'Wi-Fi',
+  'Parkování',
+  'Bezbariérový přístup',
+  'Dětský koutek',
+  'Vstup se psy',
+];
+
+export const MOCK_RESTAURANTS: Restaurant[] = [
+  {
+    id: '1',
+    name: 'Restaurace Zelená Zahrada',
+    description: 'Elegantní restaurace s krásnou zahradou nabízející to nejlepší z české i mezinárodní kuchyně.',
+    address: 'Šmilovského 12, Praha 2',
+    city: 'Praha',
+    coordinates: { lat: 50.0725, lng: 14.4420 },
+    phone: '+420 123 456 789',
+    rating: 4.8,
+    cuisine: ['Česká', 'Mezinárodní'],
+    features: ['Terasa', 'Wi-Fi', 'Vstup se psy'],
+    imageUrl: 'https://images.unsplash.com/photo-1559339352-11d035aa65de?ixlib=rb-4.0.3&auto=format&fit=crop&w=1000&q=80',
+    reviews: [
+      {
+        id: 'r1',
+        author: 'Kala Jiri',
+        date: '2025-10-07',
+        text: 'Tuto restauraci navštěvujeme jednou za čas. Nestalo se mi ze by jídlo nebylo chutné, obsluha vždy usměvavá, ceny dnešním poměrům normální. Takze tuto restauraci mohu jen doporučit.',
+        rating: 5
+      },
+      {
+        id: 'r2',
+        author: 'Miloš',
+        date: '2025-10-25',
+        text: 'První dojem je super, místo je krásný, atmosféra super-krb, obrazy, doplňky.',
+        rating: 5
+      }
+    ],
+    isOpen: true,
+  },
+  {
+    id: '2',
+    name: 'Pizza Nuova',
+    description: 'Autentická neapolská pizza a čerstvé těstoviny v srdci Prahy.',
+    address: 'Revoluční 1, Praha 1',
+    city: 'Praha',
+    coordinates: { lat: 50.0895, lng: 14.4270 },
+    phone: '+420 987 654 321',
+    rating: 4.5,
+    cuisine: ['Italská'],
+    features: ['Wi-Fi', 'Dětský koutek'],
+    imageUrl: 'https://images.unsplash.com/photo-1579751626657-72bc17010498?ixlib=rb-4.0.3&auto=format&fit=crop&w=1000&q=80',
+    reviews: [],
+    isOpen: true,
+  },
+  {
+    id: '3',
+    name: 'Burger Inn',
+    description: 'Nejlepší burgery ve městě, připravované z čerstvého hovězího masa.',
+    address: 'Běhounská 9, Brno',
+    city: 'Brno',
+    coordinates: { lat: 49.1975, lng: 16.6080 },
+    phone: '+420 111 222 333',
+    rating: 4.7,
+    cuisine: ['Burger', 'Americká'],
+    features: ['Parkování', 'Wi-Fi'],
+    imageUrl: 'https://images.unsplash.com/photo-1568901346375-23c9450c58cd?ixlib=rb-4.0.3&auto=format&fit=crop&w=1000&q=80',
+    reviews: [],
+    isOpen: false,
+  },
+  {
+    id: '4',
+    name: 'Asian Temple',
+    description: 'Moderní asijská kuchyně s důrazem na čerstvé suroviny a autentické chutě.',
+    address: 'Bílkova 13, Praha 1',
+    city: 'Praha',
+    coordinates: { lat: 50.0900, lng: 14.4200 },
+    phone: '+420 444 555 666',
+    rating: 4.6,
+    cuisine: ['Asijská'],
+    features: ['Terasa', 'Bezbariérový přístup'],
+    imageUrl: 'https://images.unsplash.com/photo-1517248135467-4c7edcad34c4?ixlib=rb-4.0.3&auto=format&fit=crop&w=1000&q=80',
+    reviews: [],
+    isOpen: true,
+  },
+  {
+    id: '5',
+    name: 'Potrefená Husa',
+    description: 'Tradiční česká kuchyně v moderním pojetí a široký výběr piv.',
+    address: 'Stodolní 15, Ostrava',
+    city: 'Ostrava',
+    coordinates: { lat: 49.8350, lng: 18.2920 },
+    phone: '+420 777 888 999',
+    rating: 4.2,
+    cuisine: ['Česká'],
+    features: ['Terasa', 'Wi-Fi', 'Parkování'],
+    imageUrl: 'https://images.unsplash.com/photo-1514933651103-005eec06c04b?ixlib=rb-4.0.3&auto=format&fit=crop&w=1000&q=80',
+    reviews: [],
+    isOpen: true,
+  },
+  {
+    id: '6',
+    name: 'Vegetka',
+    description: 'Zdravá a chutná vegetariánská a veganská jídla.',
+    address: 'Kounicova 2, Brno',
+    city: 'Brno',
+    coordinates: { lat: 49.2000, lng: 16.6050 },
+    phone: '+420 222 333 444',
+    rating: 4.9,
+    cuisine: ['Vegetariánská'],
+    features: ['Wi-Fi', 'Vstup se psy'],
+    imageUrl: 'https://images.unsplash.com/photo-1512621776951-a57141f2eefd?ixlib=rb-4.0.3&auto=format&fit=crop&w=1000&q=80',
+    reviews: [],
+    isOpen: true,
+  },
+  {
+    id: '7',
+    name: 'Valašská koliba Fojtka',
+    description: 'Tradiční valašská kuchyně v stylovém prostředí.',
+    address: 'Hutisko 123, Hutisko',
+    city: 'Hutisko',
+    coordinates: { lat: 49.4350, lng: 18.2200 },
+    phone: '+420 123 123 123',
+    rating: 3.5,
+    cuisine: ['Česká'],
+    features: ['Terasa'],
+    imageUrl: 'https://images.unsplash.com/photo-1555396273-367ea4eb4db5?ixlib=rb-4.0.3&auto=format&fit=crop&w=1000&q=80',
+    reviews: [
+        {
+            id: 'r3',
+            author: 'Petr',
+            date: '2025-08-16',
+            text: 'Navštěva Tůmova Chabeřického Mlýna pro nás byla obrovským zklamáním. Přijeli jsme plní očekávání, ale místo příjemného zážitku jsme strávili téměř hodinu ve frontě.',
+            rating: 2
+        }
+    ],
+    isOpen: true,
+  },
+  {
+    id: '8',
+    name: 'Restaurace Tůmův Chabeřický mlýn',
+    description: 'Mlýnská restaurace s poctivou kuchyní.',
+    address: 'Chabeřice 5, Chabeřice',
+    city: 'Chabeřice',
+    coordinates: { lat: 49.7500, lng: 15.0800 },
+    phone: '+420 987 987 987',
+    rating: 5.0,
+    cuisine: ['Česká'],
+    features: ['Terasa', 'Parkování'],
+    imageUrl: 'https://images.unsplash.com/photo-1587574293340-e0011c4e8ecf?ixlib=rb-4.0.3&auto=format&fit=crop&w=1000&q=80',
+    reviews: [
+        {
+            id: 'r4',
+            author: 'Martin',
+            date: '2025-08-08',
+            text: 'Skvělá, milá obsluha. Výborné jídlo, ceny naprosto top. Není co vytknout.',
+            rating: 5
+        }
+    ],
+    isOpen: true,
+  }
+];
